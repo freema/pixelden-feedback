@@ -1,0 +1,35 @@
+name: Game Idea
+description: Pitch a game you'd love to play on PixelDen
+title: "[Game Idea] "
+labels: ["game-idea"]
+body:
+  - type: textarea
+    id: concept
+    attributes:
+      label: Game concept
+      description: Describe your game idea. What genre? What makes it fun?
+      placeholder: "A pixel art roguelike where..."
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Genre
+      options:
+        - Arcade
+        - Puzzle
+        - Action
+        - Strategy
+        - RPG
+        - Platformer
+        - Racing
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: inspiration
+    attributes:
+      label: Inspiration
+      description: Any existing games or ideas that inspired this?
+    validations:
+      required: false
